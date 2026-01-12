@@ -1,0 +1,58 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "69653337ee6d749fb303cd8e",
+  "agent_purpose": "assistant",
+  "description": "Customer support agent that answers queries by searching website knowledge base and providing helpful responses with sources and follow-up suggestions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "number",
+      "follow_up_suggestions": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "Hello! How can I assist you today? Please let me know if you have any questions or need support.",
+      "sources": [],
+      "confidence": 0.95,
+      "follow_up_suggestions": [
+        "Ask about product features",
+        "Inquire about support hours"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2023-10-05T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-12T17:45:52.115640",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "Hello! How can I assist you today? Please let me know if you have any questions or need support.",
+      "sources": [],
+      "confidence": 0.95,
+      "follow_up_suggestions": [
+        "Ask about product features",
+        "Inquire about support hours"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2023-10-05T12:00:00Z"
+    }
+  }
+}
